@@ -1,0 +1,41 @@
+# Customer Segmentation Using K-Means Clustering & PCA
+
+**Internship:** InternAlpha | **Task:** 2
+
+## Overview
+An unsupervised machine learning project that groups customers into distinct behavioral segments using **K-Means Clustering** and visualizes the resulting clusters in two dimensions via **Principal Component Analysis (PCA)**. Built as part of **InternAlpha — Task 2** to support targeted marketing and customer retention strategies.
+
+## Dataset & Preprocessing
+* **Records:** 200 customer entries
+* **Features:** `Age`, `Annual Income (k$)`, `Spending Score (1-100)`
+* **Data Quality:** Verified with `0` duplicate rows
+
+## Methodology & Evaluation
+* **Optimal Cluster Selection:** Evaluated Within-Cluster Sum of Squares (WCSS / Inertia) using the Elbow Method to select **$K = 5$** clusters.
+* **Clustering Model:** Trained K-Means with 5 clusters on customer demographic and spending attributes.
+* **Cluster Validation:** Achieved a **Silhouette Score of 0.627**, indicating well-separated cluster structure.
+* **Dimensionality Reduction:** Applied PCA to project customer segments onto a 2D plane (`PCA1` vs. `PCA2`) for visual inspection.
+
+## Cluster Distribution ($K = 5$)
+| Cluster | Customer Count |
+| :---: | :---: |
+| 0 | 41 |
+| 1 | 34 |
+| 2 | 35 |
+| 3 | 46 |
+| 4 | 44 |
+
+## Visual Outputs
+* **Figure 1:** Elbow Method for Optimal $K$ (WCSS / Inertia across $K = 2$ to $10$)
+* **Figure 2:** Customer Segmentation using K-Means (Annual Income vs. Spending Score)
+* **Figure 3:** Customer Segments — PCA View
+
+## Tech Stack
+* Python (`pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`)
+
+## Usage
+```bash
+git clone <repository-url>
+cd <repository-folder>
+pip install pandas numpy scikit-learn matplotlib seaborn
+python <script-name>.py
